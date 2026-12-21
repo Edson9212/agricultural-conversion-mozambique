@@ -1,0 +1,24 @@
+﻿FIGURE AND TABLE CAPTIONS (English)
+
+Figure 1. Location map and provincial division of Mozambique, with the main ports and transport routes.
+Figure 2. Observed cropland conversion between 2003–2007 and 2015–2019, expressed as the proportion of converted pixels in 5 km cells, from the 100 m at-risk pixels (GLAD; Potapov et al., 2022).
+Figure 3. Panel of predictors used in the models: (a) slope (degrees), (b) elevation (m), (c) distance to roads (km) and (d) precipitation (mm). [adjust to the final selection]
+Figure 4. Odds ratios of the full model (M3) with 95% confidence intervals and cluster-robust standard errors grouped by 50 km spatial blocks. Continuous variables are standardised (OR per 1 standard deviation); categories are compared with the reference category (temperature T6; Luvisols and Lixisols; gneisses and granitoids; Niassa province). Blue: p < 0.05; grey: not significant. Logarithmic scale.
+Figure 5. Effect of each continuous variable on the odds of cropland conversion, relative to the sample mean, holding all other variables constant (model M3). The dashed line indicates no effect (OR = 1) and the dotted line the sample mean.
+Figure 6. Cropland conversion probability map for Mozambique (model M3, 100 m resolution), classified into five risk classes: very low (< 0.5%), low (0.5–1%), medium (1–2%), high (2–4%) and very high (≥ 4%).
+Figure 7. Performance (AUC) of logistic regression (M3), Random Forest and gradient boosting under spatial 50 km block validation, temporal validation (training on conversions up to 2011; testing on 2015–2019 conversions) and both combined. Error bars show the standard deviation across folds; the axis starts at 0.5 (chance level).
+Figure S1. Calibration of model M3 by deciles of predicted probability, using predictions for blocks not used in the fit. The dashed line is perfect calibration. Logarithmic scales.
+
+Table 1. Predictor variables, sources and treatment in the logistic models.
+Table 2. Performance and fit of the nested logistic models (n = 743,970 pixels; 11,357 conversions; 392 blocks of 50 km). Block AUC: mean and standard deviation across five spatial folds.
+Table 3. Odds ratios of model M3 with 95% confidence intervals and cluster-robust standard errors by 50 km blocks. Continuous variables are standardised.
+Table 4. Sensitivity analyses of model M3. Each variant uses a new 1% sample of the at-risk population, so variant A differs slightly from the main model.
+Table 5. Distribution of the cropland conversion probability classes (model M3) over the at-risk population (74.35 million ha).
+Table S1. Mean predicted probability and observed conversion by province. Note: the fit uses the same pixels, so this table is not an independent validation.
+Table 6. Algorithm performance under spatial and temporal validation: AUC, Brier score and the share of observed conversions falling in the top 10% and top 20% of pixels by predicted probability.
+
+TEXT FOR THE QGIS MAPS (titles and legends, in English)
+Figure 1: title "Mozambique: provincial division"; legend "Provincial boundary", "Provincial capital", "Port".
+Figure 2: title "Observed cropland conversion (2003–2007 → 2015–2019)"; legend "Proportion of converted pixels (%)": 0–0.5; 0.5–1; 1–2; 2–5; 5–10; > 10 [according to your classes].
+Figure 3: one title per panel: "Slope (degrees)", "Elevation (m)", "Distance to roads (km)", "Precipitation (mm)".
+Figure 6: title "Cropland conversion probability (model M3)"; legend "Risk class": Very low (< 0.5%), Low (0.5–1%), Medium (1–2%), High (2–4%), Very high (≥ 4%); "Areas not at risk (already cropland in 2003 or 2007)".

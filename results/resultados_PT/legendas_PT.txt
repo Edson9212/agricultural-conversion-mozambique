@@ -1,0 +1,24 @@
+﻿LEGENDAS DAS FIGURAS E TABELAS (português)
+
+Figura 1. Mapa de localização e divisão provincial de Moçambique, com os principais portos e vias de comunicação.
+Figura 2. Conversão agrícola observada entre 2003–2007 e 2015–2019, expressa como proporção de pixels convertidos em células de 5 km, a partir de pixels de 100 m da população em risco (GLAD; Potapov et al., 2022).
+Figura 3. Painel de preditores utilizados nos modelos: (a) declividade (graus), (b) altitude (m), (c) distância a estradas (km) e (d) precipitação (mm). [ajustar à seleção final]
+Figura 4. Odds ratios do modelo completo (M3) com intervalos de confiança de 95% e erros-padrão robustos agrupados em blocos espaciais de 50 km. As variáveis contínuas estão padronizadas (OR por 1 desvio-padrão) e as categorias são comparadas com a de referência (temperatura T6; Luvissolos e Lixissolos; gnaisses e granitoides; província de Niassa). Azul: p < 0,05; cinzento: não significativo. Escala logarítmica.
+Figura 5. Efeito de cada variável contínua nas odds de conversão agrícola, relativamente ao valor médio da amostra, mantendo as restantes variáveis constantes (modelo M3). A linha tracejada indica ausência de efeito (OR = 1) e a linha pontilhada a média da amostra.
+Figura 6. Mapa de probabilidade de conversão agrícola em Moçambique (modelo M3, resolução de 100 m), classificado em cinco classes de risco: muito baixa (< 0,5%), baixa (0,5–1%), média (1–2%), alta (2–4%) e muito alta (≥ 4%).
+Figura 7. Comparação do desempenho (AUC) entre a regressão logística (M3), a Random Forest e o gradient boosting, em validação espacial por blocos de 50 km, em validação temporal (treino com conversões até 2011; teste em conversões de 2015–2019) e na combinação das duas. As barras de erro indicam o desvio-padrão entre as dobras; o eixo começa em 0,5 (desempenho ao acaso).
+Figura S1. Calibração do modelo M3 por decis de probabilidade prevista, com previsões fora dos blocos usados no ajuste. A linha tracejada representa a calibração perfeita. Escalas logarítmicas.
+
+Tabela 1. Variáveis preditoras, fontes e tratamento nos modelos logísticos.
+Tabela 2. Desempenho e ajuste dos modelos logísticos encaixados (n = 743 970 pixels; 11 357 conversões; 392 blocos de 50 km). AUC em blocos: média e desvio-padrão de cinco dobras espaciais.
+Tabela 3. Odds ratios do modelo M3 com intervalos de confiança de 95% e erros-padrão robustos agrupados em blocos de 50 km. As variáveis contínuas estão padronizadas.
+Tabela 4. Análises de sensibilidade do modelo M3. Cada variante usa uma amostra nova de 1% da população em risco, pelo que a variante A difere ligeiramente do modelo principal.
+Tabela 5. Distribuição das classes de probabilidade de conversão agrícola (modelo M3) na população em risco (74,35 milhões de ha).
+Tabela S1. Probabilidade média prevista e conversão observada por província. Nota: o ajuste usa os mesmos pixels, pelo que esta tabela não constitui validação independente.
+Tabela 6. Desempenho dos algoritmos em validação espacial e temporal: AUC, índice de Brier e percentagem de conversões observadas nos 10% e 20% de pixels com maior probabilidade prevista.
+
+TEXTOS PARA OS MAPAS FEITOS NO QGIS (títulos e legendas, em português)
+Figura 1: título "Moçambique: divisão provincial"; legenda "Limite provincial", "Capital provincial", "Porto".
+Figura 2: título "Conversão agrícola observada (2003–2007 → 2015–2019)"; legenda "Proporção de pixels convertidos (%)": 0–0,5; 0,5–1; 1–2; 2–5; 5–10; > 10 [conforme as suas classes].
+Figura 3: um título por painel: "Declividade (graus)", "Altitude (m)", "Distância a estradas (km)", "Precipitação (mm)".
+Figura 6: título "Probabilidade de conversão agrícola (modelo M3)"; legenda "Classe de risco": Muito baixa (< 0,5%), Baixa (0,5–1%), Média (1–2%), Alta (2–4%), Muito alta (≥ 4%); "Áreas sem risco (já agrícolas em 2003 ou 2007)".

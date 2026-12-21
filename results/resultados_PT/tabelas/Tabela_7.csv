@@ -1,0 +1,10 @@
+﻿Cenário;Modelo;AUC (média ± dp);Brier;Eventos no top 10% (%);Eventos no top 20% (%);Pixels de teste;Eventos de teste
+Espacial (blocos de 50 km);Regressão logística (M3);0,805 ± 0,019;0,01471;42,1;64,3;743 970;11 357
+Temporal;Regressão logística (M3);0,808;0,00983;43,6;65,6;739 253;7 449
+Temporal + espacial;Regressão logística (M3);0,788 ± 0,015;0,00986;40,3;62,5;739 253;7 449
+Espacial (blocos de 50 km);Random Forest;0,835 ± 0,006;0,01447;47,7;69,8;743 970;11 357
+Temporal;Random Forest;0,861;0,00970;55,7;75,9;739 253;7 449
+Temporal + espacial;Random Forest;0,811 ± 0,013;0,00980;43,9;64,8;739 253;7 449
+Espacial (blocos de 50 km);Gradient boosting;0,830 ± 0,007;0,01455;46,6;68,7;743 970;11 357
+Temporal;Gradient boosting;0,852;0,00971;53,0;73,9;739 253;7 449
+Temporal + espacial;Gradient boosting;0,809 ± 0,009;0,00982;43,4;64,5;739 253;7 449

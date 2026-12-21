@@ -1,0 +1,6 @@
+﻿Risk class;Area (M ha);Area (%);Predicted prob. (%);Observed conversion (%);Converted pixels
+1. Very low (< 0.5%);29.57;39.8;0.24;0.16;46,766
+2. Low (0.5–1%);14.86;20.0;0.73;0.56;83,673
+3. Medium (1–2%);14.09;19.0;1.42;1.44;202,207
+4. High (2–4%);9.25;12.4;2.79;3.48;322,137
+5. Very high (≥ 4%);6.58;8.8;7.62;7.31;481,078

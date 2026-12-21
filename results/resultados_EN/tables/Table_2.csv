@@ -1,0 +1,4 @@
+﻿Model;Parameters;AIC;McFadden pseudo-R²;AUC (fit);AUC (blocks, mean ± SD);Brier
+M1 Biophysical;25;108,481;0.077;0.740;0.717 ± 0.051;0.01479
+M2 + Accessibility;29;103,073;0.123;0.808;0.788 ± 0.029;0.01467
+M3 + Province;38;100,802;0.143;0.828;0.805 ± 0.019;0.01460

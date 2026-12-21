@@ -1,0 +1,7 @@
+﻿Variant;Pixels;Conversions;Rate (%);AUC (blocks)
+A. Base (50% threshold);744,009;11,344;1.52;0.814
+B. 25% threshold;733,231;16,227;2.21;0.803
+C. 75% threshold;751,887;6,913;0.92;0.827
+D. Also absent in 2011;739,282;7,441;1.01;0.808
+E. Event defined with 2019 only;744,009;21,922;2.95;0.802
+F. With distance to water supply;744,009;11,344;1.52;0.814

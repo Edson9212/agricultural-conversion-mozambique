@@ -1,0 +1,4 @@
+﻿modelo,parametros,AIC,pseudoR2_McFadden,AUC_treino,AUC_blocos_media,AUC_blocos_dp,Brier,blocos_50km
+M1_biofisico,25,108481.2,0.0774,0.7402,0.7172,0.0513,0.01479,392
+M2_mais_acessibilidade,29,103072.6,0.1235,0.8077,0.7882,0.029,0.01467,392
+M3_mais_provincia,38,100802.2,0.143,0.8284,0.8053,0.0186,0.0146,392

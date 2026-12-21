@@ -1,0 +1,6 @@
+﻿CONTEÚDO DESTA PASTA (português)
+figuras\   Figuras do artigo a 300 dpi (4 floresta, 5 curvas de efeito, 7 comparação de modelos, S1 calibração). As figuras 1, 2, 3 e 6 são mapas do QGIS.
+tabelas\   Tabelas 2 a 6 e S1 em Excel (Tabelas_artigo.xlsx, uma folha por tabela) e em CSV.
+legendas_PT.txt   Legendas de todas as figuras e tabelas e textos sugeridos para os mapas do QGIS.
+Código (comum às duas línguas, na pasta python_artigo_2): modelo_logistico.py, figuras_tabelas.py, sensibilidade.py,
+mapa_probabilidade.py, comparacao_ml_temporal.py e figuras_bilingues.py. Para voltar a gerar estas pastas: py figuras_bilingues.py

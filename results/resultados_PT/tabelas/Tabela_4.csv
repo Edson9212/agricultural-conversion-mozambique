@@ -1,0 +1,7 @@
+﻿Variante;Pixels;Conversões;Taxa (%);AUC (blocos)
+A. Base (limiar 50%);744 009;11 344;1,52;0,814
+B. Limiar 25%;733 231;16 227;2,21;0,803
+C. Limiar 75%;751 887;6 913;0,92;0,827
+D. Ausência também em 2011;739 282;7 441;1,01;0,808
+E. Evento só com 2019;744 009;21 922;2,95;0,802
+F. Com distância a abastecimento;744 009;11 344;1,52;0,814

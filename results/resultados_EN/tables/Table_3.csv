@@ -1,0 +1,38 @@
+﻿Group;Variable;OR (95% CI);p
+Continuous variables;Precipitation;1.23 (1.01–1.49);0.038
+Continuous variables;Slope (linear);0.42 (0.36–0.50);<0.001
+Continuous variables;Slope (quadratic);1.03 (0.98–1.07);0.295
+Continuous variables;Elevation (linear);2.43 (1.90–3.12);<0.001
+Continuous variables;Elevation (quadratic);0.93 (0.88–0.99);0.026
+Continuous variables;Distance to roads (log);0.73 (0.65–0.82);<0.001
+Continuous variables;Distance to highways (log);0.75 (0.67–0.85);<0.001
+Continuous variables;Distance to rivers (log);1.01 (0.95–1.08);0.641
+Continuous variables;Distance to irrigation schemes (log);0.80 (0.73–0.88);<0.001
+Temperature;Temperature: T1–T3;1.11 (0.62–1.98);0.735
+Temperature;Temperature: T4;2.19 (1.44–3.34);<0.001
+Temperature;Temperature: T5;1.50 (1.09–2.05);0.012
+Soil;Soil: Arenosols;1.24 (0.91–1.71);0.174
+Soil;Soil: Cambisols;0.86 (0.52–1.40);0.538
+Soil;Soil: Ferralsols, Acrisols, Nitisols;1.08 (0.79–1.46);0.638
+Soil;Soil: Fluvisols, Gleysols;2.54 (1.76–3.66);<0.001
+Soil;Soil: Leptosols;0.86 (0.58–1.26);0.427
+Soil;Soil: Others;1.43 (0.50–4.15);0.506
+Soil;Soil: Planosols, Phaeozems;1.65 (1.13–2.40);0.009
+Soil;Soil: Solonetz;0.94 (0.55–1.61);0.831
+Soil;Soil: Vertisols;2.21 (1.47–3.31);<0.001
+Geology;Geology: Alluvium;1.50 (1.03–2.20);0.035
+Geology;Geology: Carbonate rocks;0.98 (0.59–1.60);0.926
+Geology;Geology: Undifferentiated Quaternary;0.59 (0.37–0.95);0.029
+Geology;Geology: Mafic and ultramafic rocks;0.84 (0.66–1.07);0.165
+Geology;Geology: Sedimentary rocks;0.44 (0.29–0.67);<0.001
+Geology;Geology: Terraces and dunes;1.28 (0.71–2.29);0.412
+Geology;Geology: Schists, quartzites, metavolcanics;1.15 (0.92–1.44);0.220
+Province;Province: Cabo Delgado;4.31 (2.71–6.86);<0.001
+Province;Province: Gaza;1.49 (0.65–3.37);0.345
+Province;Province: Inhambane;1.29 (0.66–2.52);0.452
+Province;Province: Manica;2.14 (1.34–3.41);0.001
+Province;Province: Maputo Province;2.43 (1.05–5.66);0.039
+Province;Province: Nampula;5.89 (3.81–9.10);<0.001
+Province;Province: Sofala;2.40 (1.22–4.73);0.012
+Province;Province: Tete;1.93 (1.29–2.87);0.001
+Province;Province: Zambézia;2.53 (1.28–5.00);0.007
