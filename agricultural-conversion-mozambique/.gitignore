@@ -1,0 +1,22 @@
+# dados e resultados pesados / large data and outputs
+data/*
+!data/README.md
+outputs/
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.zip
+# configuração local / local configuration
+src/config_local.py
+# Python
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db

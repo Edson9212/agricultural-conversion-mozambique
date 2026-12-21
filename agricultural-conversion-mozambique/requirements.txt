@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+rasterio
+scikit-learn
+matplotlib
+openpyxl
+geopandas   # só para distancia_estradas.py / only for distancia_estradas.py
