@@ -52,7 +52,9 @@ Input rasters are **not** redistributed: they come from the Mozambique–Brazil 
 - **Input data:** not covered by this license; subject to the terms of their original providers.
 
 ## How to cite
-Please cite the article (once published) and this repository (see [CITATION.cff](CITATION.cff)). A Zenodo DOI will be added after the first release.
+Please cite the article (once published) and this repository (see [CITATION.cff](CITATION.cff)). The archived code is available on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25506598.svg)](https://doi.org/10.5281/zenodo.25506598) (concept DOI, always resolves to the latest version; v1.0.0 is [10.5281/zenodo.25506599](https://doi.org/10.5281/zenodo.25506599)).
+
+Suggested citation: Costa, E. S. da; Ferreira, N. C. (2026). *Agricultural conversion in Mozambique: logistic regression code* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25506598
 
 ## Authors and contact
 Edson Subtil da Costa and Nilson Clementino Ferreira. Open an issue on GitHub for questions.
